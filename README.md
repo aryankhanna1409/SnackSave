@@ -64,6 +64,6 @@ All source lives in `SnackSave/app/src/main/java/com/example/snacksave/`.
 
 Made to keep a little more money in your pocket
 
-<sub>Part of <a href="https://github.com/aryankhanna1409">Aryan Khanna's portfolio</a>: one loop, five pours, from robots to AI systems.</sub>
+<sub>Part of <a href="https://github.com/aryankhanna1409">Aryan Khanna's portfolio</a>: one loop, five stops, from robots to AI systems.</sub>
 
 </div>
